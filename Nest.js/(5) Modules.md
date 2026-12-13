@@ -11,7 +11,7 @@ This command creates **[module_name]** folder inside **src** directory, inside w
 import { Module } from '@nestjs/common';
 
 @Module({})
-export class AuthModule {}
+export class Module_NameModule {}
 ```
 
 It also updates the root module i.e; **app.module.ts**. The newly created module is mentioned in **imports** of **@Module** deocrator.
@@ -27,7 +27,7 @@ import { AuthModule } from './auth/auth.module.js';
   controllers: [AppController],
   providers: [AppService],
 })
-// All other created modules are registered under app module
+
 export class AppModule {}
 ```
 
