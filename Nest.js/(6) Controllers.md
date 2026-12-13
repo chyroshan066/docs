@@ -12,7 +12,8 @@ This command creates 2 files, and update 1 inside **[controller_name/module_name
 ```
 import { Controller } from '@nestjs/common';
 
-@Controller('auth') // For every new route, this prefix will be applied. Which means the routes will be like this: /auth/route-name
+// '@Controller' is registered in 'controllers' array of the module.
+@Controller('auth') // For every new route, this prefix will be applied. Which means the routes will be like this: /auth/route-name.
 export class AuthController {}
 ```
 
