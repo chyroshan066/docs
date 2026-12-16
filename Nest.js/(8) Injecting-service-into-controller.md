@@ -56,7 +56,7 @@ export class AuthController {
 }
 ```
 
-The shorthand version for injecting **service** into the **controller** is simply defining **constructor** by mentioning **access modifiers** of the argument:
+The shorthand version for injecting **service** into the **controller** is by simply defining **constructor** and mentioning **access modifiers** of the argument:
 
 ```
 constructor(private readonly authService: AuthService) {}
