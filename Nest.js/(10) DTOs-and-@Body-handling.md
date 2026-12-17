@@ -1,4 +1,4 @@
-A **DTO** carries data from the **client request → controller → service.**
+A **DTO (Data Transfer Object)** carries data from the **client request → controller → service.**
 <br> A DTO is just a class (or interface) you define yourself:
 
 ```
