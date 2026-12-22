@@ -1,5 +1,5 @@
 Create a **[module_name].guard.ts** file in the same **module** directory.
-<br> The sample code is written below:
+<br> The sample code for **guard.ts** is written below:
 
 ```
 import {
